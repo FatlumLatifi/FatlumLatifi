@@ -1,3 +1,1 @@
-## Halo ##
-
-Ich programmiere manchmal, normalerweise allein.
+I like to read, sometimes.
